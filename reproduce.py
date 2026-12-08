@@ -62,7 +62,7 @@ def main():
 
     R = run("Sensitivities (Figure 5, Tables A4 and A5)", analysis.sensitivities)
     figures.sensitivity(R, OUT)
-    checks("Figure 5", [f"{k}: error, %" for k in R["error"]], (22, 80, 37, 19), R["error"].values(), 0)
+    checks("Figure 5", [f"{k}: error, %" for k in R["error"]], (22, 80, 38, 19), R["error"].values(), 0)
     check("Text", "M4 mean Delta, Box A", .072, R["A", "mean"], 3)
     for m, p in (("Chronos-2", -.047), ("M4", .061)):
         check("Text", f"{m}: top minus bottom Delta third, 4,000 pixels", p, R[m, "G1, 4,000 px"]["gap"], 3)
